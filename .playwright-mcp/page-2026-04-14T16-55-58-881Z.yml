@@ -1,0 +1,109 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - img [ref=e8]
+          - generic [ref=e11]: CarbonLink
+        - generic [ref=e12]:
+          - button "Supplier" [ref=e13] [cursor=pointer]
+          - button "Buyer" [ref=e14] [cursor=pointer]
+      - generic [ref=e15]:
+        - generic [ref=e16]: supplier
+        - button "Onboarding" [ref=e17] [cursor=pointer]:
+          - img [ref=e18]
+          - text: Onboarding
+        - button "Wizard" [ref=e21] [cursor=pointer]:
+          - img [ref=e22]
+          - text: Wizard
+        - button "Carbon Profile" [ref=e24] [cursor=pointer]:
+          - img [ref=e25]
+          - text: Carbon Profile
+        - button "Dashboard" [ref=e28] [cursor=pointer]:
+          - img [ref=e29]
+          - text: Dashboard
+        - button "Insights" [ref=e31] [cursor=pointer]:
+          - img [ref=e32]
+          - text: Insights
+        - button "Inventar" [ref=e34] [cursor=pointer]:
+          - img [ref=e35]
+          - text: Inventar
+        - button "Ziele" [ref=e38] [cursor=pointer]:
+          - img [ref=e39]
+          - text: Ziele
+        - generic [ref=e43]: Gemeinsam
+        - button "Connections" [ref=e44] [cursor=pointer]:
+          - img [ref=e45]
+          - text: Connections
+        - button "Team" [ref=e48] [cursor=pointer]:
+          - img [ref=e49]
+          - text: Team
+        - button "Konto" [ref=e54] [cursor=pointer]:
+          - img [ref=e55]
+          - text: Konto
+      - generic [ref=e58]:
+        - img [ref=e59]
+        - generic [ref=e63]:
+          - generic [ref=e64]: Müller Metallbau GmbH
+          - generic [ref=e65]: Dual-Role · Winterthur
+    - generic [ref=e67]:
+      - heading "Supplier Dashboard" [level=1] [ref=e68]
+      - paragraph [ref=e69]: Müller Metallbau GmbH · 2024
+      - generic [ref=e70]:
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - generic [ref=e74]: Total
+            - generic [ref=e75]: 1.523t
+            - generic [ref=e76]: "-6.2% YoY"
+          - img [ref=e78]
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - generic [ref=e84]: Scope 1
+            - generic [ref=e85]: 182t
+          - img [ref=e87]
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - generic [ref=e92]: Scope 2 (Loc)
+            - generic [ref=e93]: 94t
+            - generic [ref=e94]: "Market: 19t"
+          - img [ref=e96]
+        - generic [ref=e99]:
+          - generic [ref=e100]:
+            - generic [ref=e101]: Scope 3
+            - generic [ref=e102]: 1,247t
+            - generic [ref=e103]: 81.9%
+          - img [ref=e105]
+      - generic [ref=e108]:
+        - generic [ref=e109]:
+          - heading "Scope 3" [level=3] [ref=e110]
+          - img [ref=e113]:
+            - generic [ref=e115]:
+              - generic [ref=e117]: "0"
+              - generic [ref=e119]: "200"
+              - generic [ref=e121]: "400"
+              - generic [ref=e123]: "600"
+              - generic [ref=e125]: "800"
+            - generic [ref=e127]:
+              - generic [ref=e129]: PurchasedGoods
+              - generic [ref=e131]: Transport(Up)
+              - generic [ref=e133]: CapitalGoods
+              - generic [ref=e135]: Business Travel
+              - generic [ref=e137]: Commuting
+              - generic [ref=e139]: Fuel & Energy
+              - generic [ref=e141]: Transport(Down)
+              - generic [ref=e143]: Waste
+              - generic [ref=e145]: LeasedAssets
+        - generic [ref=e146]:
+          - heading "YoY" [level=3] [ref=e147]
+          - img [ref=e150]:
+            - generic [ref=e152]:
+              - generic [ref=e154]: "2022"
+              - generic [ref=e156]: "2023"
+              - generic [ref=e158]: "2024"
+            - generic [ref=e160]:
+              - generic [ref=e162]: "0"
+              - generic [ref=e164]: "350"
+              - generic [ref=e166]: "700"
+              - generic [ref=e168]: "1050"
+              - generic [ref=e170]: "1400"
+  - generic [ref=e177]: "350"

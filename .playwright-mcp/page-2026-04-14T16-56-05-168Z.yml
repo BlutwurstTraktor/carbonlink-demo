@@ -1,0 +1,126 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - img [ref=e8]
+          - generic [ref=e11]: CarbonLink
+        - generic [ref=e12]:
+          - button "Supplier" [ref=e13] [cursor=pointer]
+          - button "Buyer" [ref=e14] [cursor=pointer]
+      - generic [ref=e15]:
+        - generic [ref=e16]: supplier
+        - button "Onboarding" [ref=e211] [cursor=pointer]:
+          - img [ref=e212]
+          - text: Onboarding
+        - button "Wizard" [ref=e215] [cursor=pointer]:
+          - img [ref=e216]
+          - text: Wizard
+        - button "Carbon Profile" [ref=e218] [cursor=pointer]:
+          - img [ref=e219]
+          - text: Carbon Profile
+        - button "Dashboard" [ref=e222] [cursor=pointer]:
+          - img [ref=e223]
+          - text: Dashboard
+        - button "Insights" [ref=e225] [cursor=pointer]:
+          - img [ref=e226]
+          - text: Insights
+        - button "Inventar" [ref=e228] [cursor=pointer]:
+          - img [ref=e229]
+          - text: Inventar
+        - button "Ziele" [ref=e232] [cursor=pointer]:
+          - img [ref=e233]
+          - text: Ziele
+        - generic [ref=e43]: Gemeinsam
+        - button "Connections" [ref=e237] [cursor=pointer]:
+          - img [ref=e238]
+          - text: Connections
+        - button "Team" [ref=e241] [cursor=pointer]:
+          - img [ref=e242]
+          - text: Team
+        - button "Konto" [ref=e247] [cursor=pointer]:
+          - img [ref=e248]
+          - text: Konto
+      - generic [ref=e58]:
+        - img [ref=e59]
+        - generic [ref=e63]:
+          - generic [ref=e64]: Müller Metallbau GmbH
+          - generic [ref=e65]: Dual-Role · Winterthur
+    - generic [ref=e251]:
+      - generic [ref=e252]:
+        - generic [ref=e253]:
+          - heading "Reduktionsziele" [level=1] [ref=e254]
+          - paragraph [ref=e255]: SBTi-Committed · Basisjahr 2024 · 1.5°C-Pfad
+        - generic [ref=e256]:
+          - generic [ref=e257]: SBTi Committed
+          - button "Ziel einreichen" [ref=e258] [cursor=pointer]:
+            - img [ref=e259]
+            - text: Ziel einreichen
+      - generic [ref=e263]:
+        - generic [ref=e265]:
+          - generic [ref=e266]:
+            - generic [ref=e267]: Baseline 2024
+            - generic [ref=e268]: 1,523t
+            - generic [ref=e269]: tCO₂e gesamt
+          - img [ref=e271]
+        - generic [ref=e274]:
+          - generic [ref=e275]:
+            - generic [ref=e276]: Ziel 2030
+            - generic [ref=e277]: 1,100t
+            - generic [ref=e278]: −28% vs. Baseline
+          - img [ref=e280]
+        - generic [ref=e285]:
+          - generic [ref=e286]:
+            - generic [ref=e287]: Massnahmen-Pipeline
+            - generic [ref=e288]: 270t
+            - generic [ref=e289]: 64% des Ziels gedeckt
+          - img [ref=e291]
+        - generic [ref=e295]:
+          - generic [ref=e296]:
+            - generic [ref=e297]: Verbleibend
+            - generic [ref=e298]: 153t
+            - generic [ref=e299]: Lücke zu 2030-Ziel
+          - img [ref=e301]
+      - generic [ref=e303]:
+        - button "Übersicht" [ref=e304] [cursor=pointer]
+        - button "Massnahmen" [ref=e305] [cursor=pointer]
+        - button "Rahmenwerke" [ref=e306] [cursor=pointer]
+      - generic [ref=e307]:
+        - generic [ref=e308]:
+          - heading "Emissionspfad vs. SBTi-Ziel" [level=3] [ref=e309]
+          - img [ref=e312]:
+            - generic [ref=e314]:
+              - generic [ref=e316]: "2024"
+              - generic [ref=e318]: "2025"
+              - generic [ref=e320]: "2026"
+              - generic [ref=e322]: "2027"
+              - generic [ref=e324]: "2030"
+              - generic [ref=e326]: "2035"
+            - generic [ref=e328]:
+              - generic [ref=e330]: 600t
+              - generic [ref=e332]: 850t
+              - generic [ref=e334]: 1100t
+              - generic [ref=e336]: 1350t
+              - generic [ref=e338]: 1600t
+          - generic [ref=e341]:
+            - generic [ref=e342]: SBTi-Pfad
+            - generic [ref=e344]: Ist-Emissionen
+        - generic [ref=e346]:
+          - generic [ref=e347]:
+            - generic [ref=e348]: Fortschritt 2030
+            - generic [ref=e350]:
+              - generic [ref=e351]: Pipeline deckt Ziel
+              - strong [ref=e352]: 64%
+            - generic [ref=e355]: Noch 153t ungedeckt — neue Massnahmen nötig.
+          - generic [ref=e356]:
+            - generic [ref=e357]: Reduktion nach Scope
+            - generic [ref=e359]:
+              - generic [ref=e360]: Scope 1
+              - generic [ref=e361]: 34%
+            - generic [ref=e365]:
+              - generic [ref=e366]: Scope 2
+              - generic [ref=e367]: 49%
+            - generic [ref=e371]:
+              - generic [ref=e372]: Scope 3
+              - generic [ref=e373]: 17%
+  - generic [ref=e177]: "600"

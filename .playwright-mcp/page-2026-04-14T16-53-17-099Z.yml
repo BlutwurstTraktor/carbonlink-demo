@@ -1,0 +1,100 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - img [ref=e8]
+          - generic [ref=e11]: CarbonLink
+        - generic [ref=e12]:
+          - button "Supplier" [ref=e13] [cursor=pointer]
+          - button "Buyer" [ref=e14] [cursor=pointer]
+      - generic [ref=e15]:
+        - generic [ref=e16]: supplier
+        - button "Onboarding" [ref=e206] [cursor=pointer]:
+          - img [ref=e207]
+          - text: Onboarding
+        - button "Wizard" [ref=e210] [cursor=pointer]:
+          - img [ref=e211]
+          - text: Wizard
+        - button "Carbon Profile" [ref=e213] [cursor=pointer]:
+          - img [ref=e214]
+          - text: Carbon Profile
+        - button "Dashboard" [ref=e217] [cursor=pointer]:
+          - img [ref=e218]
+          - text: Dashboard
+        - button "Insights" [ref=e220] [cursor=pointer]:
+          - img [ref=e221]
+          - text: Insights
+        - button "Inventar" [ref=e223] [cursor=pointer]:
+          - img [ref=e224]
+          - text: Inventar
+        - generic [ref=e38]: Gemeinsam
+        - button "Connections" [ref=e227] [cursor=pointer]:
+          - img [ref=e228]
+          - text: Connections
+        - button "Team" [ref=e231] [cursor=pointer]:
+          - img [ref=e232]
+          - text: Team
+        - button "Konto" [ref=e237] [cursor=pointer]:
+          - img [ref=e238]
+          - text: Konto
+      - generic [ref=e53]:
+        - img [ref=e54]
+        - generic [ref=e58]:
+          - generic [ref=e59]: Müller Metallbau GmbH
+          - generic [ref=e60]: Dual-Role · Winterthur
+    - generic [ref=e241]:
+      - heading "Insights" [level=1] [ref=e242]
+      - generic [ref=e243]:
+        - generic [ref=e244]:
+          - generic [ref=e245]:
+            - img [ref=e246]
+            - generic [ref=e250]: CSRD
+          - generic [ref=e253]: 68%
+          - button "3 Lücken" [ref=e254] [cursor=pointer]:
+            - img [ref=e255]
+            - text: 3 Lücken
+        - generic [ref=e257]:
+          - generic [ref=e258]:
+            - img [ref=e259]
+            - generic [ref=e262]: SBTi
+          - generic [ref=e263]: "-4.2%/yr"
+          - paragraph [ref=e264]:
+            - text: "Aktuell: -6.2%"
+            - generic [ref=e265]: On Track
+        - generic [ref=e266]:
+          - generic [ref=e267]:
+            - img [ref=e268]
+            - generic [ref=e270]: Branche
+          - generic [ref=e271]: Top 25%
+          - paragraph [ref=e272]: NACE 25.1 DACH
+      - generic [ref=e273]:
+        - heading "🚀 Quick Wins" [level=3] [ref=e274]
+        - generic [ref=e276] [cursor=pointer]:
+          - generic [ref=e277]:
+            - img [ref=e278]
+            - generic [ref=e280]:
+              - generic [ref=e281]: LED Werkshalle
+              - generic [ref=e282]: S2 · CHF 8K
+          - generic [ref=e283]:
+            - generic [ref=e284]: "-12t/yr"
+            - generic [ref=e285]: "-12.7% · ROI: 1.5J"
+        - generic [ref=e287] [cursor=pointer]:
+          - generic [ref=e288]:
+            - img [ref=e289]
+            - generic [ref=e291]:
+              - generic [ref=e292]: Flotte → HVO100
+              - generic [ref=e293]: S1 · +CHF 4.2K/yr
+          - generic [ref=e294]:
+            - generic [ref=e295]: "-58t/yr"
+            - generic [ref=e296]: "-80% · ROI: Sofort"
+        - generic [ref=e298] [cursor=pointer]:
+          - generic [ref=e299]:
+            - img [ref=e300]
+            - generic [ref=e302]:
+              - generic [ref=e303]: 30% Flüge → Video
+              - generic [ref=e304]: S3 · CHF 0
+          - generic [ref=e305]:
+            - generic [ref=e306]: "-20t/yr"
+            - generic [ref=e307]: "-30% · ROI: Sofort"
+  - generic [ref=e172]: "350"

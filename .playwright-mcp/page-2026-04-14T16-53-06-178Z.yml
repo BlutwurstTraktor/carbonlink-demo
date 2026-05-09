@@ -1,0 +1,106 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - img [ref=e8]
+          - generic [ref=e11]: CarbonLink
+        - generic [ref=e12]:
+          - button "Supplier" [ref=e13] [cursor=pointer]
+          - button "Buyer" [ref=e14] [cursor=pointer]
+      - generic [ref=e15]:
+        - generic [ref=e16]: supplier
+        - button "Onboarding" [ref=e17] [cursor=pointer]:
+          - img [ref=e18]
+          - text: Onboarding
+        - button "Wizard" [ref=e21] [cursor=pointer]:
+          - img [ref=e22]
+          - text: Wizard
+        - button "Carbon Profile" [ref=e24] [cursor=pointer]:
+          - img [ref=e25]
+          - text: Carbon Profile
+        - button "Dashboard" [ref=e28] [cursor=pointer]:
+          - img [ref=e29]
+          - text: Dashboard
+        - button "Insights" [ref=e31] [cursor=pointer]:
+          - img [ref=e32]
+          - text: Insights
+        - button "Inventar" [ref=e34] [cursor=pointer]:
+          - img [ref=e35]
+          - text: Inventar
+        - generic [ref=e38]: Gemeinsam
+        - button "Connections" [ref=e39] [cursor=pointer]:
+          - img [ref=e40]
+          - text: Connections
+        - button "Team" [ref=e43] [cursor=pointer]:
+          - img [ref=e44]
+          - text: Team
+        - button "Konto" [ref=e49] [cursor=pointer]:
+          - img [ref=e50]
+          - text: Konto
+      - generic [ref=e53]:
+        - img [ref=e54]
+        - generic [ref=e58]:
+          - generic [ref=e59]: Müller Metallbau GmbH
+          - generic [ref=e60]: Dual-Role · Winterthur
+    - generic [ref=e62]:
+      - heading "Supplier Dashboard" [level=1] [ref=e63]
+      - paragraph [ref=e64]: Müller Metallbau GmbH · 2024
+      - generic [ref=e65]:
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - generic [ref=e69]: Total
+            - generic [ref=e70]: 1.523t
+            - generic [ref=e71]: "-6.2% YoY"
+          - img [ref=e73]
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - generic [ref=e79]: Scope 1
+            - generic [ref=e80]: 182t
+          - img [ref=e82]
+        - generic [ref=e85]:
+          - generic [ref=e86]:
+            - generic [ref=e87]: Scope 2 (Loc)
+            - generic [ref=e88]: 94t
+            - generic [ref=e89]: "Market: 19t"
+          - img [ref=e91]
+        - generic [ref=e94]:
+          - generic [ref=e95]:
+            - generic [ref=e96]: Scope 3
+            - generic [ref=e97]: 1,247t
+            - generic [ref=e98]: 81.9%
+          - img [ref=e100]
+      - generic [ref=e103]:
+        - generic [ref=e104]:
+          - heading "Scope 3" [level=3] [ref=e105]
+          - img [ref=e108]:
+            - generic [ref=e110]:
+              - generic [ref=e112]: "0"
+              - generic [ref=e114]: "200"
+              - generic [ref=e116]: "400"
+              - generic [ref=e118]: "600"
+              - generic [ref=e120]: "800"
+            - generic [ref=e122]:
+              - generic [ref=e124]: PurchasedGoods
+              - generic [ref=e126]: Transport(Up)
+              - generic [ref=e128]: CapitalGoods
+              - generic [ref=e130]: Business Travel
+              - generic [ref=e132]: Commuting
+              - generic [ref=e134]: Fuel & Energy
+              - generic [ref=e136]: Transport(Down)
+              - generic [ref=e138]: Waste
+              - generic [ref=e140]: LeasedAssets
+        - generic [ref=e141]:
+          - heading "YoY" [level=3] [ref=e142]
+          - img [ref=e145]:
+            - generic [ref=e147]:
+              - generic [ref=e149]: "2022"
+              - generic [ref=e151]: "2023"
+              - generic [ref=e153]: "2024"
+            - generic [ref=e155]:
+              - generic [ref=e157]: "0"
+              - generic [ref=e159]: "350"
+              - generic [ref=e161]: "700"
+              - generic [ref=e163]: "1050"
+              - generic [ref=e165]: "1400"
+  - generic [ref=e172]: "350"

@@ -1,0 +1,13 @@
+Kreditor;Kred.-Nr.;Netto CHF;Währung;WG-Code;NACE;Land;Ort;Jahr
+Stahl Müller AG;K-10042;2100000;CHF;RM-Steel;24.10;CH;Schaffhausen;2024
+Thyssenkrupp Schweiz AG;K-10088;1400000;CHF;RM-Steel;24.20;CH;Zürich;2024
+Logistik Weber GmbH;K-10103;680000;CHF;SVC-Transport;49.41;CH;Basel;2024
+Elektro Huber AG;K-10055;510000;CHF;RM-Electric;27.12;CH;Bern;2024
+Büro Meier AG;K-10211;320000;CHF;SVC-Office;68.20;CH;Winterthur;2024
+IT Solutions Basel GmbH;K-10189;240000;CHF;SVC-IT;62.01;CH;Basel;2024
+Entsorgung Zürich AG;K-10067;180000;CHF;SVC-Waste;38.11;CH;Zürich;2024
+Reisebüro Schmid GmbH;K-10298;95000;CHF;SVC-Travel;79.11;CH;Luzern;2024
+Schrauben Keller AG;K-10134;175000;CHF;RM-Fasteners;25.94;CH;St. Gallen;2024
+Lackiererei Frei GmbH;K-10156;145000;CHF;SVC-Coating;25.61;DE;Konstanz;2024
+Hydraulik Partner AG;K-10201;92000;CHF;RM-Hydraulic;28.12;AT;Feldkirch;2024
+Verpackung Baumgartner;K-10222;68000;CHF;RM-Packaging;17.21;CH;Aarau;2024

@@ -1,0 +1,17 @@
+Kategorie;Beschreibung;Brennstoff/Typ;Menge;Einheit;Standort;Bemerkung
+Stationäre Verbrennung;Gasheizung Werkshalle;Erdgas;38500;m³;Winterthur Hauptwerk;Jahresverbrauch gemessen
+Stationäre Verbrennung;Diesel-Notstromaggregat;Diesel;1200;Liter;Winterthur Hauptwerk;Notstrombetrieb
+Firmenflotte;Mercedes Sprinter;Diesel;32000;km;Winterthur;11.5 L/100km
+Firmenflotte;VW Transporter;Diesel;28000;km;Winterthur;9.8 L/100km
+Firmenflotte;BMW 320d (Geschäftsleitung);Diesel;22000;km;Winterthur;6.2 L/100km
+Kältemittel;Klimaanlage Büro;R-410A;3.5;kg;Winterthur Hauptwerk;Nachfüllung 2024
+Strom;Elektrizität Hauptwerk;Netzstrom;485000;kWh;Winterthur Hauptwerk;Stromrechnung EKZ
+Strom;Elektrizität Büro;Netzstrom;42000;kWh;Winterthur Büro;Stromrechnung EKZ
+Fernwärme;Fernwärme Bürogebäude;Fernwärme;95000;kWh;Winterthur Büro;Stadtwerk Winterthur
+Geschäftsreisen;Flüge Europa;Economy;12;Flüge;-;Zürich-München, Zürich-Frankfurt etc.
+Geschäftsreisen;Flüge Interkontinental;Business;2;Flüge;-;Zürich-Shanghai (Messe)
+Geschäftsreisen;Hotel Übernachtungen;Hotel;45;Nächte;-;Diverse DACH
+Pendlerverkehr;Mitarbeiter gesamt;Diverse;85;Mitarbeiter;Winterthur;Durchschnitt 18km einfach
+Abfall;Metallschrott;Recycling;120;Tonnen;Winterthur Hauptwerk;Stahl- und Aluschrott
+Abfall;Restmüll;Verbrennung;18;Tonnen;Winterthur Hauptwerk;KVA
+Abfall;Kartonage;Recycling;8;Tonnen;Winterthur Hauptwerk;Verpackungsmaterial

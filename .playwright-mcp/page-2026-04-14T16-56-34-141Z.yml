@@ -1,0 +1,146 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - img [ref=e8]
+          - generic [ref=e11]: CarbonLink
+        - generic [ref=e12]:
+          - button "Supplier" [ref=e13] [cursor=pointer]
+          - button "Buyer" [ref=e14] [cursor=pointer]
+      - generic [ref=e15]:
+        - generic [ref=e16]: supplier
+        - button "Onboarding" [ref=e211] [cursor=pointer]:
+          - img [ref=e212]
+          - text: Onboarding
+        - button "Wizard" [ref=e215] [cursor=pointer]:
+          - img [ref=e216]
+          - text: Wizard
+        - button "Carbon Profile" [ref=e218] [cursor=pointer]:
+          - img [ref=e219]
+          - text: Carbon Profile
+        - button "Dashboard" [ref=e222] [cursor=pointer]:
+          - img [ref=e223]
+          - text: Dashboard
+        - button "Insights" [ref=e225] [cursor=pointer]:
+          - img [ref=e226]
+          - text: Insights
+        - button "Inventar" [ref=e228] [cursor=pointer]:
+          - img [ref=e229]
+          - text: Inventar
+        - button "Ziele" [ref=e232] [cursor=pointer]:
+          - img [ref=e233]
+          - text: Ziele
+        - generic [ref=e43]: Gemeinsam
+        - button "Connections" [ref=e237] [cursor=pointer]:
+          - img [ref=e238]
+          - text: Connections
+        - button "Team" [ref=e241] [cursor=pointer]:
+          - img [ref=e242]
+          - text: Team
+        - button "Konto" [ref=e247] [cursor=pointer]:
+          - img [ref=e248]
+          - text: Konto
+      - generic [ref=e58]:
+        - img [ref=e59]
+        - generic [ref=e63]:
+          - generic [ref=e64]: Müller Metallbau GmbH
+          - generic [ref=e65]: Dual-Role · Winterthur
+    - generic [ref=e251]:
+      - generic [ref=e252]:
+        - generic [ref=e253]:
+          - heading "Reduktionsziele" [level=1] [ref=e254]
+          - paragraph [ref=e255]: SBTi-Committed · Basisjahr 2024 · 1.5°C-Pfad
+        - generic [ref=e256]:
+          - generic [ref=e257]: SBTi Committed
+          - button "Ziel einreichen" [ref=e258] [cursor=pointer]:
+            - img [ref=e259]
+            - text: Ziel einreichen
+      - generic [ref=e263]:
+        - generic [ref=e265]:
+          - generic [ref=e266]:
+            - generic [ref=e267]: Baseline 2024
+            - generic [ref=e268]: 1,523t
+            - generic [ref=e269]: tCO₂e gesamt
+          - img [ref=e271]
+        - generic [ref=e274]:
+          - generic [ref=e275]:
+            - generic [ref=e276]: Ziel 2030
+            - generic [ref=e277]: 1,100t
+            - generic [ref=e278]: −28% vs. Baseline
+          - img [ref=e280]
+        - generic [ref=e285]:
+          - generic [ref=e286]:
+            - generic [ref=e287]: Massnahmen-Pipeline
+            - generic [ref=e288]: 270t
+            - generic [ref=e289]: 64% des Ziels gedeckt
+          - img [ref=e291]
+        - generic [ref=e295]:
+          - generic [ref=e296]:
+            - generic [ref=e297]: Verbleibend
+            - generic [ref=e298]: 153t
+            - generic [ref=e299]: Lücke zu 2030-Ziel
+          - img [ref=e301]
+      - generic [ref=e303]:
+        - button "Übersicht" [ref=e304] [cursor=pointer]
+        - button "Massnahmen" [ref=e305] [cursor=pointer]
+        - button "Rahmenwerke" [active] [ref=e306] [cursor=pointer]
+      - generic [ref=e440]:
+        - generic [ref=e442]:
+          - generic [ref=e443]:
+            - generic [ref=e444]:
+              - img [ref=e445]
+              - heading "SBTi 1.5°C" [level=3] [ref=e447]
+              - generic [ref=e448]: committed
+            - generic [ref=e449]:
+              - generic [ref=e450]:
+                - strong [ref=e451]: "Reduktion:"
+                - text: 42% bis 2030
+              - generic [ref=e452]:
+                - strong [ref=e453]: "Scope:"
+                - text: S1+S2+S3
+              - generic [ref=e454]:
+                - strong [ref=e455]: "Deadline:"
+                - text: 2026-12-31
+          - button "Details" [ref=e456] [cursor=pointer]:
+            - img [ref=e457]
+            - text: Details
+        - generic [ref=e462]:
+          - generic [ref=e463]:
+            - generic [ref=e464]:
+              - img [ref=e465]
+              - heading "CSRD / ESRS E1" [level=3] [ref=e467]
+              - generic [ref=e468]: in progress
+            - generic [ref=e469]:
+              - generic [ref=e470]:
+                - strong [ref=e471]: "Reduktion:"
+                - text: Transitionsplan
+              - generic [ref=e472]:
+                - strong [ref=e473]: "Scope:"
+                - text: S1+S2+S3
+              - generic [ref=e474]:
+                - strong [ref=e475]: "Deadline:"
+                - text: 2025-06-30
+          - button "Details" [ref=e476] [cursor=pointer]:
+            - img [ref=e477]
+            - text: Details
+        - generic [ref=e482]:
+          - generic [ref=e483]:
+            - generic [ref=e484]:
+              - img [ref=e485]
+              - heading "Swiss CO₂-Gesetz" [level=3] [ref=e487]
+              - generic [ref=e488]: compliant
+            - generic [ref=e489]:
+              - generic [ref=e490]:
+                - strong [ref=e491]: "Reduktion:"
+                - text: Net Zero 2050
+              - generic [ref=e492]:
+                - strong [ref=e493]: "Scope:"
+                - text: S1+S2
+              - generic [ref=e494]:
+                - strong [ref=e495]: "Deadline:"
+                - text: 2030-12-31
+          - button "Details" [ref=e496] [cursor=pointer]:
+            - img [ref=e497]
+            - text: Details
+  - generic [ref=e177]: "600"

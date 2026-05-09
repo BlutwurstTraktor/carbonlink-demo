@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(npx vite:*)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(npm install:*)",
+      "Bash(npx vitest:*)",
+      "Bash(grep -A 5 \"renders heading and company\\\\|shows Scope 1\\\\|clicking Wizard card\\\\|renders with Industrie\\\\|Weiter button\\\\|navigating forward\\\\|publishing from\\\\|clicking drop area\\\\|edit button is visible\\\\|renders heading$\")",
+      "mcp__playwright",
+      "Bash(New-Item -ItemType Directory -Force -Path \"c:\\\\Users\\\\micha\\\\Proton Drive\\\\michael.staehli\\\\My files\\\\CarbonLink\\\\Prototype\\\\.github\\\\workflows\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\Users\\\\micha\\\\Proton Drive\\\\michael.staehli\\\\My files\\\\CarbonLink\\\\Prototype\\\\.github\\\\workflows\")",
+      "Bash(Get-Content \"c:\\\\Users\\\\micha\\\\Proton Drive\\\\michael.staehli\\\\My files\\\\CarbonLink\\\\Prototype\\\\package.json\")"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"C:/Users/micha/Proton Drive/michael.staehli/My files/CarbonLink/Prototype\" && npm run dev",
+            "statusMessage": "Starting dev server...",
+            "async": true
+          }
+        ]
+      }
+    ]
+  }
+}

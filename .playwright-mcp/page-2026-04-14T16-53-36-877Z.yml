@@ -1,0 +1,126 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - img [ref=e8]
+          - generic [ref=e11]: CarbonLink
+        - generic [ref=e12]:
+          - button "Supplier" [ref=e13] [cursor=pointer]
+          - button "Buyer" [active] [ref=e14] [cursor=pointer]
+      - generic [ref=e15]:
+        - generic [ref=e16]: buyer
+        - button "Dashboard" [ref=e420] [cursor=pointer]:
+          - img [ref=e421]
+          - text: Dashboard
+        - button "AI Data Import" [ref=e423] [cursor=pointer]:
+          - img [ref=e424]
+          - text: AI Data Import
+        - button "Scope 3 Coverage" [ref=e427] [cursor=pointer]:
+          - img [ref=e428]
+          - text: Scope 3 Coverage
+        - button "Supplier Vergleich" [ref=e431] [cursor=pointer]:
+          - img [ref=e432]
+          - text: Supplier Vergleich
+        - button "Allocation" [ref=e435] [cursor=pointer]:
+          - img [ref=e436]
+          - text: Allocation
+        - button "Reports" [ref=e439] [cursor=pointer]:
+          - img [ref=e440]
+          - text: Reports
+        - generic [ref=e38]: Gemeinsam
+        - button "Connections" [ref=e443] [cursor=pointer]:
+          - img [ref=e444]
+          - text: Connections
+        - button "Team" [ref=e447] [cursor=pointer]:
+          - img [ref=e448]
+          - text: Team
+        - button "Konto" [ref=e453] [cursor=pointer]:
+          - img [ref=e454]
+          - text: Konto
+      - generic [ref=e53]:
+        - img [ref=e54]
+        - generic [ref=e58]:
+          - generic [ref=e59]: Müller Metallbau GmbH
+          - generic [ref=e60]: Dual-Role · Winterthur
+    - generic [ref=e457]:
+      - heading "Buyer Dashboard" [level=1] [ref=e458]
+      - paragraph [ref=e459]: Müller Metallbau GmbH · 8 Supplier · 2024
+      - generic [ref=e460]:
+        - generic [ref=e462]:
+          - generic [ref=e463]:
+            - generic [ref=e464]: Scope 3
+            - generic [ref=e465]: 1,247t
+          - img [ref=e467]
+        - generic [ref=e471]:
+          - generic [ref=e472]:
+            - generic [ref=e473]: Abdeckung
+            - generic [ref=e474]: 75%
+            - generic [ref=e475]: 6/8
+          - img [ref=e477]
+        - generic [ref=e481]:
+          - generic [ref=e482]:
+            - generic [ref=e483]: Qualität
+            - generic [ref=e484]: 71%
+          - img [ref=e486]
+        - generic [ref=e489]:
+          - generic [ref=e490]:
+            - generic [ref=e491]: Trend
+            - generic [ref=e492]: "-4.8%"
+          - img [ref=e494]
+      - generic [ref=e497]:
+        - generic [ref=e498]:
+          - heading "Scope 3" [level=3] [ref=e499]
+          - img [ref=e502]:
+            - generic [ref=e504]:
+              - generic [ref=e506]: Cat 1
+              - generic [ref=e508]: Cat 4
+              - generic [ref=e510]: Cat 2
+              - generic [ref=e512]: Cat 6
+              - generic [ref=e514]: Cat 7
+              - generic [ref=e516]: Cat 3
+              - generic [ref=e518]: Cat 9
+            - generic [ref=e520]:
+              - generic [ref=e522]: "0"
+              - generic [ref=e524]: "200"
+              - generic [ref=e526]: "400"
+              - generic [ref=e528]: "600"
+              - generic [ref=e530]: "800"
+        - generic [ref=e548]:
+          - heading "Top Emitters" [level=3] [ref=e549]
+          - generic [ref=e550]:
+            - generic [ref=e551]:
+              - generic [ref=e552]: Stahl Müller AG
+              - generic [ref=e553]: CHF 2.1M
+            - generic [ref=e554]:
+              - generic [ref=e555]: 312t
+              - generic [ref=e556]: verified
+          - generic [ref=e557]:
+            - generic [ref=e558]:
+              - generic [ref=e559]: Thyssenkrupp Schweiz
+              - generic [ref=e560]: CHF 1.4M
+            - generic [ref=e561]:
+              - generic [ref=e562]: 208t
+              - generic [ref=e563]: verified
+          - generic [ref=e564]:
+            - generic [ref=e565]:
+              - generic [ref=e566]: Logistik Weber GmbH
+              - generic [ref=e567]: CHF 680K
+            - generic [ref=e568]:
+              - generic [ref=e569]: 89t
+              - generic [ref=e570]: estimated
+          - generic [ref=e571]:
+            - generic [ref=e572]:
+              - generic [ref=e573]: Elektro Huber AG
+              - generic [ref=e574]: CHF 510K
+            - generic [ref=e575]:
+              - generic [ref=e576]: 76t
+              - generic [ref=e577]: estimated
+          - generic [ref=e578]:
+            - generic [ref=e579]:
+              - generic [ref=e580]: Büro Meier AG
+              - generic [ref=e581]: CHF 320K
+            - generic [ref=e582]:
+              - generic [ref=e583]: 18t
+              - generic [ref=e584]: pending
+  - generic [ref=e172]: Cat 1

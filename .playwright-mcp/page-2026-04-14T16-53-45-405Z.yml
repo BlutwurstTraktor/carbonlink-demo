@@ -1,0 +1,88 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - img [ref=e8]
+          - generic [ref=e11]: CarbonLink
+        - generic [ref=e12]:
+          - button "Supplier" [ref=e13] [cursor=pointer]
+          - button "Buyer" [ref=e14] [cursor=pointer]
+      - generic [ref=e15]:
+        - generic [ref=e16]: buyer
+        - button "Dashboard" [ref=e585] [cursor=pointer]:
+          - img [ref=e586]
+          - text: Dashboard
+        - button "AI Data Import" [ref=e588] [cursor=pointer]:
+          - img [ref=e589]
+          - text: AI Data Import
+        - button "Scope 3 Coverage" [ref=e592] [cursor=pointer]:
+          - img [ref=e593]
+          - text: Scope 3 Coverage
+        - button "Supplier Vergleich" [ref=e596] [cursor=pointer]:
+          - img [ref=e597]
+          - text: Supplier Vergleich
+        - button "Allocation" [ref=e600] [cursor=pointer]:
+          - img [ref=e601]
+          - text: Allocation
+        - button "Reports" [ref=e604] [cursor=pointer]:
+          - img [ref=e605]
+          - text: Reports
+        - generic [ref=e38]: Gemeinsam
+        - button "Connections" [ref=e608] [cursor=pointer]:
+          - img [ref=e609]
+          - text: Connections
+        - button "Team" [ref=e612] [cursor=pointer]:
+          - img [ref=e613]
+          - text: Team
+        - button "Konto" [ref=e618] [cursor=pointer]:
+          - img [ref=e619]
+          - text: Konto
+      - generic [ref=e53]:
+        - img [ref=e54]
+        - generic [ref=e58]:
+          - generic [ref=e59]: Müller Metallbau GmbH
+          - generic [ref=e60]: Dual-Role · Winterthur
+    - generic [ref=e622]:
+      - heading "Scope 3 Coverage" [level=1] [ref=e623]
+      - generic [ref=e624]:
+        - generic [ref=e625]:
+          - generic [ref=e628]: Verified
+          - generic [ref=e629]: 52%
+        - generic [ref=e630]:
+          - generic [ref=e633]: Estimated
+          - generic [ref=e634]: 23%
+        - generic [ref=e635]:
+          - generic [ref=e638]: Pending
+          - generic [ref=e639]: 15%
+        - generic [ref=e640]:
+          - generic [ref=e643]: Missing
+          - generic [ref=e644]: 10%
+      - generic [ref=e645]:
+        - heading "Klicken für Supplier-Details" [level=3] [ref=e647]
+        - generic [ref=e650] [cursor=pointer]:
+          - generic [ref=e651]:
+            - img [ref=e652]
+            - text: "Cat 1: Purchased Goods"
+          - generic [ref=e654]: 680t
+        - generic [ref=e661] [cursor=pointer]:
+          - generic [ref=e662]:
+            - img [ref=e663]
+            - text: "Cat 4: Transport"
+          - generic [ref=e665]: 156t
+        - generic [ref=e671] [cursor=pointer]:
+          - generic [ref=e672]:
+            - img [ref=e673]
+            - text: "Cat 2: Capital Goods"
+          - generic [ref=e675]: 145t
+        - generic [ref=e680] [cursor=pointer]:
+          - generic [ref=e681]:
+            - img [ref=e682]
+            - text: "Cat 6: Business Travel"
+          - generic [ref=e684]: 67t
+        - generic [ref=e690] [cursor=pointer]:
+          - generic [ref=e691]:
+            - img [ref=e692]
+            - text: "Cat 5: Waste"
+          - generic [ref=e694]: 38t
+  - generic [ref=e172]: Cat 1

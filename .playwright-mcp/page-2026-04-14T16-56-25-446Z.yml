@@ -1,0 +1,143 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - img [ref=e8]
+          - generic [ref=e11]: CarbonLink
+        - generic [ref=e12]:
+          - button "Supplier" [ref=e13] [cursor=pointer]
+          - button "Buyer" [ref=e14] [cursor=pointer]
+      - generic [ref=e15]:
+        - generic [ref=e16]: supplier
+        - button "Onboarding" [ref=e211] [cursor=pointer]:
+          - img [ref=e212]
+          - text: Onboarding
+        - button "Wizard" [ref=e215] [cursor=pointer]:
+          - img [ref=e216]
+          - text: Wizard
+        - button "Carbon Profile" [ref=e218] [cursor=pointer]:
+          - img [ref=e219]
+          - text: Carbon Profile
+        - button "Dashboard" [ref=e222] [cursor=pointer]:
+          - img [ref=e223]
+          - text: Dashboard
+        - button "Insights" [ref=e225] [cursor=pointer]:
+          - img [ref=e226]
+          - text: Insights
+        - button "Inventar" [ref=e228] [cursor=pointer]:
+          - img [ref=e229]
+          - text: Inventar
+        - button "Ziele" [ref=e232] [cursor=pointer]:
+          - img [ref=e233]
+          - text: Ziele
+        - generic [ref=e43]: Gemeinsam
+        - button "Connections" [ref=e237] [cursor=pointer]:
+          - img [ref=e238]
+          - text: Connections
+        - button "Team" [ref=e241] [cursor=pointer]:
+          - img [ref=e242]
+          - text: Team
+        - button "Konto" [ref=e247] [cursor=pointer]:
+          - img [ref=e248]
+          - text: Konto
+      - generic [ref=e58]:
+        - img [ref=e59]
+        - generic [ref=e63]:
+          - generic [ref=e64]: Müller Metallbau GmbH
+          - generic [ref=e65]: Dual-Role · Winterthur
+    - generic [ref=e251]:
+      - generic [ref=e252]:
+        - generic [ref=e253]:
+          - heading "Reduktionsziele" [level=1] [ref=e254]
+          - paragraph [ref=e255]: SBTi-Committed · Basisjahr 2024 · 1.5°C-Pfad
+        - generic [ref=e256]:
+          - generic [ref=e257]: SBTi Committed
+          - button "Ziel einreichen" [ref=e258] [cursor=pointer]:
+            - img [ref=e259]
+            - text: Ziel einreichen
+      - generic [ref=e263]:
+        - generic [ref=e265]:
+          - generic [ref=e266]:
+            - generic [ref=e267]: Baseline 2024
+            - generic [ref=e268]: 1,523t
+            - generic [ref=e269]: tCO₂e gesamt
+          - img [ref=e271]
+        - generic [ref=e274]:
+          - generic [ref=e275]:
+            - generic [ref=e276]: Ziel 2030
+            - generic [ref=e277]: 1,100t
+            - generic [ref=e278]: −28% vs. Baseline
+          - img [ref=e280]
+        - generic [ref=e285]:
+          - generic [ref=e286]:
+            - generic [ref=e287]: Massnahmen-Pipeline
+            - generic [ref=e288]: 270t
+            - generic [ref=e289]: 64% des Ziels gedeckt
+          - img [ref=e291]
+        - generic [ref=e295]:
+          - generic [ref=e296]:
+            - generic [ref=e297]: Verbleibend
+            - generic [ref=e298]: 153t
+            - generic [ref=e299]: Lücke zu 2030-Ziel
+          - img [ref=e301]
+      - generic [ref=e303]:
+        - button "Übersicht" [ref=e304] [cursor=pointer]
+        - button "Massnahmen" [active] [ref=e305] [cursor=pointer]
+        - button "Rahmenwerke" [ref=e306] [cursor=pointer]
+      - generic [ref=e386]:
+        - generic [ref=e387]:
+          - generic [ref=e388]: Massnahmen-Pipeline
+          - button "Massnahme" [ref=e389] [cursor=pointer]:
+            - img [ref=e390]
+            - text: Massnahme
+        - table [ref=e391]:
+          - rowgroup [ref=e392]:
+            - row "Massnahme Scope Einsparung Investition Jahr Status" [ref=e393]:
+              - columnheader "Massnahme" [ref=e394]
+              - columnheader "Scope" [ref=e395]
+              - columnheader "Einsparung" [ref=e396]
+              - columnheader "Investition" [ref=e397]
+              - columnheader "Jahr" [ref=e398]
+              - columnheader "Status" [ref=e399]
+          - rowgroup [ref=e400]:
+            - row "PV-Anlage Dach Scope 2 −38t CHF 180K 2025 geplant" [ref=e401]:
+              - cell "PV-Anlage Dach" [ref=e402]
+              - cell "Scope 2" [ref=e403]:
+                - generic [ref=e404]: Scope 2
+              - cell "−38t" [ref=e405]
+              - cell "CHF 180K" [ref=e406]
+              - cell "2025" [ref=e407]
+              - cell "geplant" [ref=e408]:
+                - generic [ref=e409]: geplant
+            - row "Fuhrpark Elektrifizierung Scope 1 −52t CHF 420K 2025 in Umsetzung" [ref=e410]:
+              - cell "Fuhrpark Elektrifizierung" [ref=e411]
+              - cell "Scope 1" [ref=e412]:
+                - generic [ref=e413]: Scope 1
+              - cell "−52t" [ref=e414]
+              - cell "CHF 420K" [ref=e415]
+              - cell "2025" [ref=e416]
+              - cell "in Umsetzung" [ref=e417]:
+                - generic [ref=e418]: in Umsetzung
+            - row "Grünstrom-Vertrag EKZ Scope 2 −56t CHF 12K/yr 2024 abgeschlossen" [ref=e419]:
+              - cell "Grünstrom-Vertrag EKZ" [ref=e420]
+              - cell "Scope 2" [ref=e421]:
+                - generic [ref=e422]: Scope 2
+              - cell "−56t" [ref=e423]
+              - cell "CHF 12K/yr" [ref=e424]
+              - cell "2024" [ref=e425]
+              - cell "abgeschlossen" [ref=e426]:
+                - generic [ref=e427]: abgeschlossen
+            - row "Lieferanten-Engagement Scope 3 −124t intern 2026 geplant" [ref=e428]:
+              - cell "Lieferanten-Engagement" [ref=e429]
+              - cell "Scope 3" [ref=e430]:
+                - generic [ref=e431]: Scope 3
+              - cell "−124t" [ref=e432]
+              - cell "intern" [ref=e433]
+              - cell "2026" [ref=e434]
+              - cell "geplant" [ref=e435]:
+                - generic [ref=e436]: geplant
+        - generic [ref=e437]:
+          - generic [ref=e438]: Total Pipeline
+          - strong [ref=e439]: −270t CO₂e/yr
+  - generic [ref=e177]: "600"
