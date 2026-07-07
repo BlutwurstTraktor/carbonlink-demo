@@ -9,13 +9,18 @@ npm install        # Install dependencies
 npm run dev        # Start dev server (Vite, with HMR)
 npm run build      # Production build
 npm run preview    # Preview production build
+npm test           # Run tests (Vitest + Testing Library, jsdom)
 ```
 
-No test or lint scripts are configured.
+No lint script is configured.
 
 ## Architecture
 
-Single-page React 18 app (Vite bundler) with no backend — all data is mocked inline. The entire application lives in **`src/CarbonLinkPrototype.jsx`**, which is a monolithic component (~330 lines of logic + screen components).
+Single-page React 18 app (Vite bundler) with no backend — all data is mocked. The UI lives in **`src/CarbonLinkPrototype.jsx`** (monolithic screen components); all demo data and GHG calculations live in **`src/data.js`** (single source of truth).
+
+### Data model (`src/data.js`)
+
+Every number shown in the UI derives from `BASE` (activity data) × `EF` (emission factors) via `calc`/`AGG`, or from `S3CATS`/`SUPPLIERS`/`ALLOC`. Never hardcode emission values in screen components — extend `data.js` instead, so all screens stay consistent (wizard defaults = inventory = dashboards). GWP reference: IPCC AR5, GWP100 (GHG Protocol / ESRS E1 requirement). SBTi target math: S1+S2 −42%, S3 −25% by 2030 vs. base year 2024.
 
 ### Role-based navigation
 

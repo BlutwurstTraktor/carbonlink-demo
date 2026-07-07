@@ -2,6 +2,7 @@ import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import CarbonLinkPrototype from "@/CarbonLinkPrototype";
+import { S3TOTAL, TOUR, TOUR_SEEN_KEY } from "@/data.js";
 
 // Recharts uses SVG measurement APIs not available in jsdom
 vi.mock("recharts", () => {
@@ -98,14 +99,14 @@ describe("Supplier Dashboard", () => {
   it("shows Scope 1, 2, 3 stat cards", () => {
     setup();
     // Check for unique stat values (hardcoded strings in the component)
-    expect(screen.getByText("182t")).toBeInTheDocument();   // Scope 1 stat value
-    expect(screen.getByText("94t")).toBeInTheDocument();    // Scope 2 stat value
-    expect(screen.getByText("1,247t")).toBeInTheDocument(); // Scope 3 stat value
+    expect(screen.getByText("181t")).toBeInTheDocument();   // Scope 1 (aus AGG abgeleitet)
+    expect(screen.getByText("79t")).toBeInTheDocument();    // Scope 2 Location
+    expect(screen.getByText(`${S3TOTAL.toLocaleString()}t`)).toBeInTheDocument(); // Scope 3, locale-unabhängig
   });
 
   it("displays YoY reduction label", () => {
     setup();
-    expect(screen.getByText(/-6\.2% yoy/i)).toBeInTheDocument();
+    expect(screen.getByText(/-4\.8% yoy/i)).toBeInTheDocument();
   });
 });
 
@@ -409,21 +410,21 @@ describe("SInsights", () => {
   });
 
   it("Quick Wins section renders all three actions", () => {
-    expect(screen.getByText(/led werkshalle/i)).toBeInTheDocument();
+    expect(screen.getByText(/led-umrüstung werkshalle/i)).toBeInTheDocument();
     expect(screen.getByText(/flotte.*hvo100/i)).toBeInTheDocument();
     expect(screen.getByText(/30%.*flüge/i)).toBeInTheDocument();
   });
 
   it("expanding a Quick Win shows its calculation basis", async () => {
     const user = userEvent.setup();
-    const ledRow = screen.getByText(/led werkshalle/i).closest("div");
+    const ledRow = screen.getByText(/led-umrüstung werkshalle/i).closest("div");
     await user.click(ledRow);
     expect(screen.getByText(/berechnungsgrundlage/i)).toBeInTheDocument();
   });
 
   it("collapsing an open Quick Win hides its detail", async () => {
     const user = userEvent.setup();
-    const ledRow = screen.getByText(/led werkshalle/i).closest("div");
+    const ledRow = screen.getByText(/led-umrüstung werkshalle/i).closest("div");
     await user.click(ledRow);
     await user.click(ledRow);
     expect(screen.queryByText(/berechnungsgrundlage/i)).not.toBeInTheDocument();
@@ -466,7 +467,7 @@ describe("SInventory", () => {
     const row = screen.getByText(/stationäre verbrennung/i).closest("div[style]");
     await user.click(row);
     expect(screen.getByText(/gasheizung werkshalle/i)).toBeInTheDocument();
-    expect(screen.getByText(/diesel notstrom/i)).toBeInTheDocument();
+    expect(screen.getByText(/diesel-notstrom/i)).toBeInTheDocument();
   });
 
   it("clicking an expanded category collapses it", async () => {
@@ -518,7 +519,7 @@ describe("BDash", () => {
   it("shows key stat cards", () => {
     // Unique stat values specific to BDash
     expect(screen.getByText("75%")).toBeInTheDocument();   // Abdeckung
-    expect(screen.getByText("71%")).toBeInTheDocument();   // Qualität
+    expect(screen.getByText("53%")).toBeInTheDocument();   // Qualität (verifizierter Anteil)
     expect(screen.getByText("-4.8%")).toBeInTheDocument(); // Trend
     expect(screen.getAllByText("Abdeckung").length).toBeGreaterThan(0);
   });
@@ -591,17 +592,18 @@ describe("BCoverage", () => {
     expect(screen.getByText("Verified")).toBeInTheDocument();
     expect(screen.getByText("Estimated")).toBeInTheDocument();
     expect(screen.getByText("Pending")).toBeInTheDocument();
-    expect(screen.getByText("Missing")).toBeInTheDocument();
+    expect(screen.getByText("Nicht erfasst")).toBeInTheDocument();
   });
 
-  it("shows Verified as 52%", () => {
-    expect(screen.getByText("52%")).toBeInTheDocument();
+  it("shows Verified as 53%", () => {
+    expect(screen.getByText("53%")).toBeInTheDocument();
   });
 
   it("category breakdown rows are present", () => {
-    expect(screen.getByText(/cat 1: purchased goods/i)).toBeInTheDocument();
-    expect(screen.getByText(/cat 4: transport/i)).toBeInTheDocument();
-    expect(screen.getByText(/cat 5: waste/i)).toBeInTheDocument();
+    expect(screen.getByText(/cat 1: eingekaufte güter/i)).toBeInTheDocument();
+    expect(screen.getByText(/cat 4: transport upstream/i)).toBeInTheDocument();
+    expect(screen.getByText(/cat 5: abfall/i)).toBeInTheDocument();
+    expect(screen.getByText(/cat 7: pendlerverkehr/i)).toBeInTheDocument();
   });
 
   it("supplier details are hidden before expanding a category", () => {
@@ -610,15 +612,15 @@ describe("BCoverage", () => {
 
   it("expanding a category shows its suppliers", async () => {
     const user = userEvent.setup();
-    const catRow = screen.getByText(/cat 1: purchased goods/i).closest("div[style]");
+    const catRow = screen.getByText(/cat 1: eingekaufte güter/i).closest("div[style]");
     await user.click(catRow);
     expect(screen.getByText("Stahl Müller AG")).toBeInTheDocument();
-    expect(screen.getByText("Thyssenkrupp")).toBeInTheDocument();
+    expect(screen.getByText("Thyssenkrupp Schweiz")).toBeInTheDocument();
   });
 
   it("collapsing an expanded category hides suppliers", async () => {
     const user = userEvent.setup();
-    const catRow = screen.getByText(/cat 1: purchased goods/i).closest("div[style]");
+    const catRow = screen.getByText(/cat 1: eingekaufte güter/i).closest("div[style]");
     await user.click(catRow);
     await user.click(catRow);
     expect(screen.queryByText("Stahl Müller AG")).not.toBeInTheDocument();
@@ -626,8 +628,8 @@ describe("BCoverage", () => {
 
   it("pending suppliers show a 'Erinnern' button", async () => {
     const user = userEvent.setup();
-    const travelRow = screen.getByText(/cat 6: business travel/i).closest("div[style]");
-    await user.click(travelRow);
+    const leasedRow = screen.getByText(/cat 8: angemietete assets/i).closest("div[style]");
+    await user.click(leasedRow);
     expect(screen.getByRole("button", { name: /erinnern/i })).toBeInTheDocument();
   });
 });
@@ -684,7 +686,7 @@ describe("BAllocation", () => {
 
   it("lists allocation rows for connected suppliers", () => {
     expect(screen.getByText("Stahl Müller AG")).toBeInTheDocument();
-    expect(screen.getByText("Logistik Weber")).toBeInTheDocument();
+    expect(screen.getByText(/Logistik Weber GmbH/)).toBeInTheDocument();
   });
 
   it("method selectors default to Revenue or Physical", () => {
@@ -740,7 +742,7 @@ describe("BReport", () => {
   });
 
   it("shows configuration options", () => {
-    expect(screen.getByText(/consolidation/i)).toBeInTheDocument();
+    expect(screen.getByText(/organisationsgrenze/i)).toBeInTheDocument();
     expect(screen.getByText(/scope 2 methode/i)).toBeInTheDocument();
   });
 
@@ -951,5 +953,66 @@ describe("CarbonLinkPrototype routing", () => {
       await user.click(screen.getByRole("button", { name: /konto/i }));
       expect(screen.getByRole("heading", { name: /^konto$/i })).toBeInTheDocument();
     }
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Guided Tour
+// ---------------------------------------------------------------------------
+describe("GuidedTour", () => {
+  const tourDialog = () => within(screen.getByRole("dialog"));
+
+  it("auto-starts on first visit", () => {
+    localStorage.removeItem(TOUR_SEEN_KEY);
+    render(<CarbonLinkPrototype />);
+    expect(screen.getByRole("dialog", { name: /willkommen bei carbonlink/i })).toBeInTheDocument();
+    localStorage.setItem(TOUR_SEEN_KEY, "1");
+  });
+
+  it("does not auto-start when already seen", () => {
+    localStorage.setItem(TOUR_SEEN_KEY, "1");
+    render(<CarbonLinkPrototype />);
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+  });
+
+  it("can be started from the sidebar and stepped through", async () => {
+    localStorage.setItem(TOUR_SEEN_KEY, "1");
+    const user = userEvent.setup();
+    render(<CarbonLinkPrototype />);
+    await user.click(screen.getByRole("button", { name: /tour starten/i }));
+    expect(screen.getByRole("dialog", { name: /willkommen bei carbonlink/i })).toBeInTheDocument();
+    await user.click(tourDialog().getByRole("button", { name: /weiter/i }));
+    expect(screen.getByText("Zwei Rollen, eine Plattform")).toBeInTheDocument();
+    expect(screen.getByText(`2 / ${TOUR.length}`)).toBeInTheDocument();
+  });
+
+  it("switches role and screen when reaching buyer steps", async () => {
+    localStorage.setItem(TOUR_SEEN_KEY, "1");
+    const user = userEvent.setup();
+    render(<CarbonLinkPrototype />);
+    await user.click(screen.getByRole("button", { name: /tour starten/i }));
+    for (let i = 0; i < 8; i++) await user.click(tourDialog().getByRole("button", { name: /weiter/i }));
+    expect(screen.getByText("Buyer: AI Data Import")).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: /^ai data import$/i })).toBeInTheDocument();
+  });
+
+  it("closing the tour sets the seen flag", async () => {
+    localStorage.removeItem(TOUR_SEEN_KEY);
+    const user = userEvent.setup();
+    render(<CarbonLinkPrototype />);
+    await user.click(screen.getByRole("button", { name: /tour beenden/i }));
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+    expect(localStorage.getItem(TOUR_SEEN_KEY)).toBe("1");
+  });
+
+  it("finishing the last step closes the tour", async () => {
+    localStorage.setItem(TOUR_SEEN_KEY, "1");
+    const user = userEvent.setup();
+    render(<CarbonLinkPrototype />);
+    await user.click(screen.getByRole("button", { name: /tour starten/i }));
+    for (let i = 0; i < TOUR.length - 1; i++) await user.click(tourDialog().getByRole("button", { name: /weiter/i }));
+    expect(screen.getByText("Bereit für den Report")).toBeInTheDocument();
+    await user.click(tourDialog().getByRole("button", { name: /fertig/i }));
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
   });
 });
