@@ -2,7 +2,7 @@ import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import CarbonLinkPrototype from "@/CarbonLinkPrototype";
-import { S3TOTAL } from "@/data.js";
+import { S3TOTAL, TOUR, TOUR_SEEN_KEY } from "@/data.js";
 
 // Recharts uses SVG measurement APIs not available in jsdom
 vi.mock("recharts", () => {
@@ -953,5 +953,66 @@ describe("CarbonLinkPrototype routing", () => {
       await user.click(screen.getByRole("button", { name: /konto/i }));
       expect(screen.getByRole("heading", { name: /^konto$/i })).toBeInTheDocument();
     }
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Guided Tour
+// ---------------------------------------------------------------------------
+describe("GuidedTour", () => {
+  const tourDialog = () => within(screen.getByRole("dialog"));
+
+  it("auto-starts on first visit", () => {
+    localStorage.removeItem(TOUR_SEEN_KEY);
+    render(<CarbonLinkPrototype />);
+    expect(screen.getByRole("dialog", { name: /willkommen bei carbonlink/i })).toBeInTheDocument();
+    localStorage.setItem(TOUR_SEEN_KEY, "1");
+  });
+
+  it("does not auto-start when already seen", () => {
+    localStorage.setItem(TOUR_SEEN_KEY, "1");
+    render(<CarbonLinkPrototype />);
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+  });
+
+  it("can be started from the sidebar and stepped through", async () => {
+    localStorage.setItem(TOUR_SEEN_KEY, "1");
+    const user = userEvent.setup();
+    render(<CarbonLinkPrototype />);
+    await user.click(screen.getByRole("button", { name: /tour starten/i }));
+    expect(screen.getByRole("dialog", { name: /willkommen bei carbonlink/i })).toBeInTheDocument();
+    await user.click(tourDialog().getByRole("button", { name: /weiter/i }));
+    expect(screen.getByText("Zwei Rollen, eine Plattform")).toBeInTheDocument();
+    expect(screen.getByText(`2 / ${TOUR.length}`)).toBeInTheDocument();
+  });
+
+  it("switches role and screen when reaching buyer steps", async () => {
+    localStorage.setItem(TOUR_SEEN_KEY, "1");
+    const user = userEvent.setup();
+    render(<CarbonLinkPrototype />);
+    await user.click(screen.getByRole("button", { name: /tour starten/i }));
+    for (let i = 0; i < 8; i++) await user.click(tourDialog().getByRole("button", { name: /weiter/i }));
+    expect(screen.getByText("Buyer: AI Data Import")).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: /^ai data import$/i })).toBeInTheDocument();
+  });
+
+  it("closing the tour sets the seen flag", async () => {
+    localStorage.removeItem(TOUR_SEEN_KEY);
+    const user = userEvent.setup();
+    render(<CarbonLinkPrototype />);
+    await user.click(screen.getByRole("button", { name: /tour beenden/i }));
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+    expect(localStorage.getItem(TOUR_SEEN_KEY)).toBe("1");
+  });
+
+  it("finishing the last step closes the tour", async () => {
+    localStorage.setItem(TOUR_SEEN_KEY, "1");
+    const user = userEvent.setup();
+    render(<CarbonLinkPrototype />);
+    await user.click(screen.getByRole("button", { name: /tour starten/i }));
+    for (let i = 0; i < TOUR.length - 1; i++) await user.click(tourDialog().getByRole("button", { name: /weiter/i }));
+    expect(screen.getByText("Bereit für den Report")).toBeInTheDocument();
+    await user.click(tourDialog().getByRole("button", { name: /fertig/i }));
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
   });
 });

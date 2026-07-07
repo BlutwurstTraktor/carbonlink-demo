@@ -217,3 +217,24 @@ export const INITIATIVES = [
   { name: "Wärmepumpe Werkshalle (ersetzt Gas)", scope: "Scope 1", saving: 60, cost: "CHF 250K", status: "geplant", year: 2026 },
   { name: "Lieferanten-Engagement: EAF-Stahl", scope: "Scope 3", saving: 120, cost: "intern", status: "geplant", year: 2026 },
 ];
+
+// Geführte Tour (Erklär-Pfad beim ersten Öffnen). target = data-tour-Attribut
+// im UI, null = zentriertes Popup. wizardStep steuert den Wizard-Schritt.
+// Bei Content-Updates die Versions-Nummer im Key hochzählen, dann erscheint
+// die Tour wie nach einem App-Update erneut.
+export const TOUR_SEEN_KEY = "carbonlink_tour_seen_v1";
+
+export const TOUR = [
+  { role: "supplier", screen: "s-dashboard", target: null, title: "Willkommen bei CarbonLink", body: "CarbonLink verbindet die CO₂-Bilanzen von Unternehmen entlang der Lieferkette. Die Demo zeigt Müller Metallbau (85 MA, Winterthur): Das Unternehmen erstellt seine eigene Bilanz als Supplier und bezieht Lieferantendaten als Buyer. Alle Zahlen sind illustrative Demo-Daten, methodisch nach GHG Protocol." },
+  { role: "supplier", screen: "s-dashboard", target: "role-toggle", title: "Zwei Rollen, eine Plattform", body: "Hier wechseln Sie die Perspektive: Als Supplier erfassen Sie die eigene Bilanz (Scope 1+2+3) und teilen sie mit Kunden. Als Buyer sehen Sie die Scope-3-Emissionen Ihrer Lieferanten — dieselben Daten, ohne doppelte Erfassung per Fragebogen." },
+  { role: "supplier", screen: "s-dashboard", target: "dash-stats", title: "Die drei Scopes", body: "Scope 1: direkte Emissionen (Heizung, Flotte, Kältemittel). Scope 2: eingekaufte Energie — immer mit zwei Werten: location-based (Netzmix) und market-based (Stromprodukt). Scope 3: die Wertschöpfungskette, hier über 80% des Totals — typisch für KMU." },
+  { role: "supplier", screen: "s-wizard", wizardStep: 2, target: "wizard-totals", title: "Erfassung im Wizard", body: "Jeder Schritt erfasst Aktivitätsdaten (m³, Liter, km, kWh) und rechnet live mit hinterlegten Emissionsfaktoren: Emission = Menge × EF. Die Schritte passen sich der Branche an; die Live-Totals zeigen jederzeit den Stand." },
+  { role: "supplier", screen: "s-wizard", wizardStep: 11, target: "wizard-review", title: "Review & Veröffentlichen", body: "Der Review zeigt das vollständige Bild inkl. Scope 3, mit beiden Scope-2-Werten. 'Veröffentlichen' stellt das Profil verbundenen Kunden zur Verfügung — die dafür keine Fragebögen mehr schicken müssen." },
+  { role: "supplier", screen: "s-inventory", target: "inventory-table", title: "Inventar & Datenqualität", body: "Jede Zahl ist bis zur Einzelquelle nachvollziehbar — Klick auf eine Kategorie öffnet den Drill-down. Die Ampel zeigt die Datenqualität (verifiziert, geschätzt, ausstehend). 2023 ist final und gesperrt, 2024 als Draft editierbar: Audit-Trail-Logik." },
+  { role: "supplier", screen: "s-insights", target: "insights-cards", title: "Compliance & Quick Wins", body: "Insights zeigt die CSRD-Readiness und konkrete Datenlücken, die sich direkt hier schliessen lassen. Die Quick Wins legen ihren Rechenweg offen — jede Empfehlung ist nachrechenbar." },
+  { role: "supplier", screen: "s-targets", target: "targets-kpis", title: "Reduktionsziele nach SBTi", body: "Ziellogik gemäss SBTi 1.5°C: Scope 1+2 minus 42%, Scope 3 minus 25% bis 2030 (Basisjahr 2024). Die Massnahmen-Pipeline wird gegen die Ziellücke gerechnet — was noch fehlt, ist sofort sichtbar." },
+  { role: "buyer", screen: "b-upload", target: "upload-drop", title: "Buyer: AI Data Import", body: "Als Buyer starten Sie mit dem, was Sie haben: der Kreditorenliste aus der Buchhaltung. Die KI mappt Spalten und NACE-Codes automatisch; daraus entstehen erste Scope-3-Schätzungen und Einladungen an Lieferanten." },
+  { role: "buyer", screen: "b-coverage", target: "coverage-cards", title: "Scope-3-Abdeckung", body: "Pro Scope-3-Kategorie sehen Sie, wie viel verifiziert, geschätzt oder ausstehend ist. Primärdaten verbundener Lieferanten ersetzen schrittweise die EEIO-Schätzungen — bei 'pending' fassen Sie direkt hier nach." },
+  { role: "buyer", screen: "b-allocation", target: "alloc-table", title: "Transparente Allokation", body: "Jede allozierte Zahl zeigt ihre 4-Stufen-Berechnung: NACE → Kategorie, Supplier-Bilanz, Allokationsanteil (Umsatz oder physisch), Resultat. Limitation offen deklariert: Ohne PCF-Daten fehlt die Vorkette der Lieferanten noch." },
+  { role: "buyer", screen: "b-report", target: null, title: "Bereit für den Report", body: "Aus denselben Daten entstehen Reports für CSRD/ESRS, CDP, GRI und Swiss OR — mit beiden Scope-2-Methoden und gekennzeichneten Schätzungen. Viel Spass beim Erkunden; die Tour lässt sich unten links jederzeit neu starten." },
+];
